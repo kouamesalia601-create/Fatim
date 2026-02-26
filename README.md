@@ -1,44 +1,4 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Fatim Boutique | Boutique Officielle Sécurisée</title>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --primary: #ff5722;
-            --primary-dark: #e64a19;
-            --secondary: #2ecc71;
-            --dark: #1a1a1a;
-            --light: #f8f9fa;
-            --white: #ffffff;
-        }
-
-        /* --- SÉCURITÉ ANTI-PIRATAGE --- */
-        body { 
-            margin: 0; font-family: 'Poppins', sans-serif; background: var(--light); 
-            user-select: none; -webkit-tap-highlight-color: transparent;
-            overflow-x: hidden;
-        }
-
-        /* --- HEADER AVEC ANIMATIONS FLOTTANTES --- */
-        .site-header { 
-            position: relative; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); 
-            padding: 60px 5%; text-align: center; overflow: hidden; color: white;
-        }
-
-        .bg-float-img {
-            position: absolute; z-index: 1; pointer-events: none;
-            object-fit: cover; border-radius: 50%; opacity: 0.4;
-            filter: blur(1px); border: 2px solid rgba(255,255,255,0.3);
-            animation: floatAnim 15s infinite ease-in-out;
-        }
-        .img-1 { width: 150px; height: 150px; top: -20px; left: -20px; }
-        .img-2 { width: 180px; height: 180px; bottom: -30px; right: -20px; animation-delay: 2s; }
-        .img-3 { width: 100px; height: 100px; top: 20%; right: 10%; animation-delay: 5s; }
+<!DOCTYPE         .img-3 { width: 100px; height: 100px; top: 20%; right: 10%; animation-delay: 5s; }
 
         @keyframes floatAnim {
             0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
